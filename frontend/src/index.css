@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-bone text-ink antialiased;
+  font-family: "Source Sans 3", sans-serif;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(242, 201, 76, 0.25), transparent 45%),
+    radial-gradient(circle at 80% 10%, rgba(43, 111, 97, 0.25), transparent 35%),
+    linear-gradient(135deg, #fbfaf7 0%, #f5f1e8 60%, #eef4f1 100%);
+  min-height: 100vh;
+}
+
+h1, h2, h3, .font-display {
+  font-family: "Fraunces", serif;
+}
+
+#root {
+  min-height: 100vh;
+}

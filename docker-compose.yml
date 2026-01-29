@@ -1,0 +1,20 @@
+services:
+  duble-all:
+    container_name: duble-all
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file: .env
+    ports:
+      - "8081:80"
+    volumes:
+      - duble-mysql-data:/var/lib/mysql
+    networks:
+      - duble-net
+
+volumes:
+  duble-mysql-data:
+
+networks:
+  duble-net:
+    driver: bridge
